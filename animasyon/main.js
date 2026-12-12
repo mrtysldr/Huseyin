@@ -39,7 +39,7 @@ sun.position.set(10, 18, 10); sun.castShadow = true; sun.shadow.mapSize.set(2048
 Object.assign(sun.shadow.camera, { left: -22, right: 22, top: 22, bottom: -22, near: 1, far: 70 });
 scene.add(sun);
 const hemi = new THREE.HemisphereLight(0xbfdfff, 0x556644, 1.5); scene.add(hemi);
-const torch = new THREE.PointLight(0xffaa55, 0, 18, 1.5); torch.position.set(0, 4, -1); scene.add(torch);
+const torch = new THREE.PointLight(0xffaa55, 0, 18, 1.5); torch.position.set(0, 5, 1); scene.add(torch);
 
 // ---------- textures ----------
 const clampc = v => Math.max(0, Math.min(255, Math.round(v)));
@@ -189,15 +189,17 @@ const CAM = [
   [0, -3, 2.5, 8, -2, 1.3, -2],
   [3.5, 3, 3, 8, 1, 1.5, -2],
   [6.8, 3, 3, 9, 0, 1.3, 0],
-  [8, 0, 3, 9, 0, 1.2, 0.5],
+  [8.1, 0, 2.0, 5.2, 0, 1.3, 0],
+  [9.4, 0, 2.6, 7.5, 0, 1.2, 0.8],
   [10, 4, 2.5, 8, 1, 1, 1.5],
   [12.5, -4, 2.5, 8, -1, 1, 1.5],
   [15, 0, 2.2, 8, 0, 1, 2],
   [16.5, 3, 2.8, 9, 0.5, 1, 3],
   [19, 0, 3, 9, 0, 1.5, -1],
   [20.2, 0, 5.2, 8.5, 0, 3.8, -3],
-  [22, 0, 5.6, 9.5, 0, 6.2, -4],
-  [26, 0, 5.8, 9.5, 0, 6.8, -4]
+  [22.3, 0, 5.6, 9.5, 0, 6.2, -4],
+  [24.2, 0, 4.9, 3.6, 0, 4.5, -3],
+  [26, 0, 4.9, 3.4, 0, 4.5, -3]
 ];
 const SKY = [[0, 0x87ceeb], [8, 0x87ceeb], [11, 0xf08a5a], [14, 0xc2566a], [18, 0x101a3c], [26, 0x070d24]];
 const SUNI = [[0, 3.2, 1.6], [8, 3.2, 1.6], [11, 2.0, 1.1], [14, 1.1, 0.8], [18, 0.5, 0.5], [26, 0.5, 0.55]];
