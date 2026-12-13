@@ -50,14 +50,14 @@ AUDIO & DIALOGUE (Native Turkish audio, background fireplace crackle, faint play
 
 ---
 
-## Sahne 3 – Kerim'in Neşesi ve Koca Ayı'nın Uyarısı (0:20 – 0:30)
+## Sahne 3 – Kerim'in Neşesi ve Koca Ayı'nın Uyarısı (0:20 – 0:30) *(Güncellendi)*
 
-**Yüklenecek resimler:** `mekan_ev_ici.jpg`, `karakter_kerim.jpg`, `karakter_koca_ayi.jpg`
+**Yüklenecek resimler:** `mekan_ev_ici.jpg`, `grup_ev_ici.jpg`
 
 ```text
-10-second 3D animated children's cartoon clip in the style of a warm Russian TV series for toddlers, soft rounded 3D characters, expressive facial animation, 24fps, no text or subtitles on screen. Keep characters identical to the reference images: cute 2-year-old toddler boy with big dark brown eyes in grey shirt, big gentle brown bear in a red scarf, 5-year-old girl in pink headscarf, and 8-year-old boy in blue shirt.
+10-second 3D animated children's cartoon clip in the style of a warm Russian TV series for toddlers, soft rounded 3D characters, expressive facial animation, 24fps, no text or subtitles on screen. STRICTLY match all four characters from the group reference image (grup_ev_ici.jpg): (1) ONLY ONE little girl in pink headscarf; (2) ONLY ONE toddler boy in grey Batman shirt; (3) ONLY ONE 8-year-old boy with short LIGHT-BROWN hair and bright BLUE long-sleeve shirt (keep his exact light-brown hair and fair face — NEVER dark/brunette hair); (4) ONLY ONE big brown bear in red scarf.
 
-SCENE (10s): Same cozy log cabin living room. First 4 seconds: the cute toddler boy bounces excitedly on the sofa cushion, waving his little hands toward the flickering TV and giggling. Next 6 seconds: the big brown bear leans forward gently, puts one furry paw/finger to his lips with a calm patient look while keeping his eyes on the TV.
+SCENE (10s): Same cozy log cabin living room. First 4 seconds: the cute toddler boy in grey shirt bounces excitedly on the orange sofa cushion toward the TV and giggles; beside him the light-brown-haired 8-year-old boy in blue shirt and the little girl in pink headscarf laugh too. Next 6 seconds: the big brown bear leans forward gently, puts one furry finger to his lips with a calm patient look while watching the TV.
 
 AUDIO & DIALOGUE (Native Turkish audio, soft TV background audio, cozy fireplace crackle):
 - Cute bubbly 2-year-old toddler voice giggling in Turkish: "Tivi! Tivi! Ha ha ha!"
@@ -176,14 +176,14 @@ AUDIO & DIALOGUE (Native Turkish audio, cartoon whoosh and comedic soft snow spl
 
 ---
 
-## Sahne 11 – Çocukların Şakacı Suçlaması ve Ayı'nın Sürprizi (1:40 – 1:50)
+## Sahne 11 – Çocukların Şakacı Suçlaması ve Ayı'nın Sürprizi (1:40 – 1:50) *(Güncellendi)*
 
-**Yüklenecek resimler:** `mekan_kar_bahce.jpg`, `karakter_masa.jpg`, `karakter_koca_ayi.jpg`
+**Yüklenecek resimler:** `mekan_kar_bahce.jpg`, `grup_kis_dis.jpg`
 
 ```text
-10-second 3D animated children's cartoon clip in the style of a warm Russian TV series for toddlers, soft rounded 3D characters, warm funny expressions, 24fps, no text or subtitles on screen. Keep characters identical to the reference images (kids in winter coats, bear in red scarf).
+10-second 3D animated children's cartoon clip in the style of a warm Russian TV series for toddlers, soft rounded 3D characters, warm funny expressions, 24fps, no text or subtitles on screen. STRICTLY match the exact four characters from the group reference image (grup_kis_dis.jpg) and NEVER duplicate any character: ONLY ONE girl in pink headscarf and pink dress, ONLY ONE 2-year-old toddler boy in grey-blue winter coat and yellow pom-pom beanie, ONLY ONE 8-year-old boy in blue puffer jacket and red knit beanie, and ONLY ONE big brown bear in red scarf.
 
-SCENE (10s): In the snowy yard, the three kids stand together pointing innocently at each other while giggling: the little girl points at the 8-year-old boy, the boy points at the toddler, and the toddler giggles covering his mouth. The big brown bear shakes snow off his ears, breaks into a warm chuckle, and walks toward the small wooden shed on the left.
+SCENE (10s): In the snowy yard, the three distinct kids stand together pointing innocently at each other while giggling: the single girl in pink headscarf points at the 8-year-old boy in blue puffer & red beanie; he points down at the tiny toddler in yellow pom-pom hat; the toddler giggles covering his mouth with his mittens. The big brown bear shakes snow off his ears, chuckles warmly, and walks toward the small wooden shed on the left.
 
 AUDIO & DIALOGUE (Native Turkish audio, kids giggling, cheerful music):
 - 5-year-old girl voice in Turkish: "Ben değilim, Hüseyin attı!"
@@ -193,14 +193,14 @@ AUDIO & DIALOGUE (Native Turkish audio, kids giggling, cheerful music):
 
 ---
 
-## Sahne 12 – Koca Ayı Kar Kızağını Getirir (1:50 – 2:00)
+## Sahne 12 – Koca Ayı Kar Kızağını Getirir (1:50 – 2:00) *(Güncellendi)*
 
-**Yüklenecek resimler:** `mekan_kar_bahce.jpg`, `kizak.jpg`, `karakter_koca_ayi.jpg`
+**Yüklenecek resimler:** `mekan_kar_bahce.jpg`, `grup_kis_dis.jpg`, `kizak.jpg`
 
 ```text
-10-second 3D animated children's cartoon clip in the style of a warm Russian TV series for toddlers, soft rounded 3D characters, bright joyful mood, 24fps, no text or subtitles on screen. Keep the wooden sled and characters identical to the reference images.
+10-second 3D animated children's cartoon clip in the style of a warm Russian TV series for toddlers, soft rounded 3D characters, bright joyful mood, 24fps, no text or subtitles on screen. STRICTLY match the wooden sled and ALL FOUR characters from the group reference image (grup_kis_dis.jpg) and NEVER duplicate any character: ONLY ONE girl in pink headscarf, ONLY ONE toddler in grey-blue coat & yellow pom-pom hat, ONLY ONE 8-year-old boy in blue puffer jacket & red beanie, and ONLY ONE brown bear in red scarf.
 
-SCENE (10s): Snowy yard. The big brown bear pulls the traditional curved wooden snow sled with rope out from beside the small wooden shed and presents it proudly. The three bundled-up kids cheer and hop happily onto the wooden sled in a line: the 8-year-old boy in front holding the front bar, the toddler in the middle, and the girl in pink headscarf at the back. The bear picks up the rope.
+SCENE (10s): Snowy yard. The big brown bear pulls the wooden snow sled with rope out from beside the small wooden shed and presents it proudly. The three distinct kids cheer and climb onto the wooden sled in a single line: the 8-year-old boy (blue puffer, red beanie) sits in front holding the bar, the toddler (grey coat, yellow pom-pom hat) sits in the middle, and the single girl (pink headscarf) sits at the back. The bear picks up the pulling rope.
 
 AUDIO & DIALOGUE (Native Turkish audio, wooden sled creak on snow, kids cheering, bright upbeat sleigh-bell music starting):
 - Deep warm bear voice proudly in Turkish: "İşte kar kızağım! Haydi bakalım, atlayın!"
@@ -225,30 +225,30 @@ AUDIO & DIALOGUE (Native Turkish audio, crisp jingling sleigh bells, swoosh of s
 
 ---
 
-## Sahne 14 – Yorulup Gün Batımında Eve Dönüş (2:10 – 2:20)
+## Sahne 14 – Yorulup Gün Batımında Eve Dönüş (2:10 – 2:20) *(Güncellendi)*
 
-**Yüklenecek resimler:** `mekan_gun_batimi.jpg`, `karakter_koca_ayi.jpg`, `karakter_kerim_kis.jpg`
+**Yüklenecek resimler:** `mekan_gun_batimi.jpg`, `grup_kis_dis.jpg`, `kizak.jpg`
 
 ```text
-10-second 3D animated children's cartoon clip in the style of a warm Russian TV series for toddlers, soft rounded 3D characters, warm golden-pink winter sunset lighting, 24fps, no text or subtitles on screen. Keep the sunset cabin yard and characters identical to the reference images.
+10-second 3D animated children's cartoon clip in the style of a warm Russian TV series for toddlers, soft rounded 3D characters, warm golden-pink winter sunset lighting, 24fps, no text or subtitles on screen. STRICTLY match the sunset cabin, the wooden sled, and ALL FOUR characters from the group reference image (grup_kis_dis.jpg): ONLY ONE brown bear in red scarf, ONLY ONE 8-year-old boy in blue puffer jacket & red beanie, ONLY ONE toddler in grey-blue coat & yellow pom-pom hat, and ONLY ONE girl in pink headscarf. No extra or different children.
 
-SCENE (10s): Golden-pink dusk at the snowy cabin yard, warm orange lights glowing in the windows, gentle evening snowflakes falling. The big brown bear walks slowly and tiredly up the snowy path pulling the empty sled behind him, wiping his brow with a happy smile. Behind him, the three bundled-up kids walk happily yet sleepily toward the cozy porch steps, rubbing their hands from the cold.
+SCENE (10s): Golden-pink dusk at the snowy cabin yard. The camera sits at the bottom of the snowy yard looking toward the glowing wooden cabin porch in the center-background. ALL FOUR characters walk TOGETHER IN THE SAME DIRECTION from the foreground up the snowy path TOWARD the glowing cabin door (nobody walks away from the cabin!). The tired smiling brown bear leads up the porch steps pulling the empty sled, and right behind him the 8-year-old boy (blue puffer, red beanie), the toddler (yellow pom-pom hat), and the girl (pink headscarf) trudge sleepily toward the warm cabin door.
 
-AUDIO & DIALOGUE (Native Turkish audio, gentle tired footsteps in snow, calm warm cozy evening music):
+AUDIO & DIALOGUE (Native Turkish audio, gentle tired footsteps crunching in snow, calm warm cozy evening music):
 - Deep warm bear voice, slightly out of breath but smiling in Turkish: "Hah hah, çok yoruldum ama çok eğlendik! Hadi içeri, sıcak çikolata yapayım!"
 - Sleepy happy 2-year-old toddler voice in Turkish: "Çikolata! Çikolata!"
 ```
 
 ---
 
-## Sahne 15 – Kapı Önünde Veda: "Bu Günümüz de Bitti!" (2:20 – 2:30)
+## Sahne 15 – Kapı Önünde Veda: "Bu Günümüz de Bitti!" (2:20 – 2:30) *(Güncellendi)*
 
-**Yüklenecek resimler:** `mekan_gun_batimi.jpg`, `karakter_masa.jpg`, `karakter_huseyin_kis.jpg`
+**Yüklenecek resimler:** `mekan_gun_batimi.jpg`, `grup_kis_dis.jpg`
 
 ```text
-10-second 3D animated children's cartoon clip in the style of a warm Russian TV series for toddlers, soft rounded 3D characters, heartwarming ending, golden dusk light, 24fps, no text or subtitles on screen. Keep the sunset cabin and characters identical to the reference images.
+10-second 3D animated children's cartoon clip in the style of a warm Russian TV series for toddlers, soft rounded 3D characters, heartwarming ending, golden dusk light, 24fps, no text or subtitles on screen. STRICTLY match the characters from grup_kis_dis.jpg and NEVER duplicate any character — there is ONLY ONE girl in pink headscarf in the entire scene!
 
-SCENE (10s): At the glowing wooden cabin porch at dusk. The bear, the 8-year-old boy, and the toddler step inside through the warm doorway waving. The little girl in pink headscarf and pink coat pauses on the porch, turns directly toward the camera with a big sweet smile, waves warmly with both mittens, then skips inside and closes the door. Slow gentle camera pull-back as warm light glows through the windows and soft snow falls.
+SCENE (10s): At the glowing wooden cabin porch at dusk. In the background doorway, ONLY the brown bear, the 8-year-old boy (blue puffer, red beanie), and the toddler (yellow pom-pom hat) wave briefly and step inside the warm glowing house (do NOT show any second girl in the doorway). Alone in the foreground on the porch steps, the ONE little girl in pink headscarf and pink dress turns directly toward the camera with a big sweet smile, waves warmly with both hands, then skips inside and closes the door. Gentle camera pull-back as warm light glows through the windows and snow falls.
 
 AUDIO & DIALOGUE (Native Turkish audio, warm soft door closing, peaceful heartwarming cartoon ending music fading softly):
 - Sweet cheerful 5-year-old girl voice in Turkish, clear and warm: "Bu günümüz de bitti! Yarın yeni maceralarda görüşürüz!"
